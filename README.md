@@ -144,7 +144,7 @@ At **Amnil Technologies**, actively participating in:
 - **Portfolio**: [adhikarirahul.com.np](https://adhikarirahul.com.np/)
 - **LinkedIn**: [rahul-adhikari-7b2a87214](https://linkedin.com/in/rahul-adhikari-7b2a87214)
 - **Email**: adrahul2014@gmail.com
-- **Phone**: +977 9847785623 (WhatsApp available)
+- **Phone**: +44 734513145(WhatsApp available)
 
 ---
 
