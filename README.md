@@ -87,7 +87,7 @@ Full-stack developer with **professional experience building secure banking and 
    - **Status**: In Development
 
 ### 3. **Writespace** - Blogging Platform MVP
-   - **Tech Stack**: React, Node.js, MongoDB
+   - **Tech Stack**: React, Node.js, PostgresSQL
    - **Role**: Full-Stack Developer
    - **Features**: Article creation, publishing, commenting system
    - **Link**: [Repository](https://github.com/Rahulad12/writespace)
